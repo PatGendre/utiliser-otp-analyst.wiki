@@ -6,9 +6,13 @@ Analyst est un module [du logiciel de recherche d’itinéraires multimodaux Ope
 OTP Analyst est mis en oeuvre dans de grandes métropoles telles que New York ou Mexico, ou [en Finlande](http://matka-aika.com/) .
 
 Présentation du logiciel OTP-A
+
 Principes du calcul d'accessibilité transport.
+
 Les données en entrée.
+
 Utilisation interactive.
+
 Calcul d'indicateurs (scripting).
 Exemples d'utilisation.
 
