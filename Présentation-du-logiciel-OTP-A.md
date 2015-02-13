@@ -7,4 +7,4 @@ Analyst est un module d’un logiciel de recherche d’itinéraires multimodaux 
 
 [Client (javascript)](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Client-javascript).
 
-Branches.
+[Branches](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Branches).
