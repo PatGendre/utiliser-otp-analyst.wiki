@@ -1,0 +1,7 @@
+En outre, OTP comprend également, côté client, plusieurs bibliothèques javascript qui permettent de construire des applications web adaptées sur mesure à chaque projet.
+Une série d’API javascript a ainsi été développée pour OTP Analyst, notamment dans le cadre du projet pour la Métropole Marseillaise,  permet d’appeler les API OTP de manière plus souple. 
+L’idée principale est de stocker en mémoire côté serveur les résultats de calculs (arbres de plus courts chemins), puis de les appeler depuis le navigateur avec différents paramètres, mais sans refaire les calculs, permettant ainsi un bon temps de réponse et une interactivité, pour l’utilisateur final.
+
+D’autres métriques sont également en cours de développement, autour du niveau de service notamment. D’autres représentations graphiques ou cartographiques sont également développées. Il est toujours possible par ailleurs d’exporter les résultats calculés par OTPA sous forme de tableaux vers des outils externes tels qu’un tableur, ou que R, le logiciel libre d’analyse statistique.
+
+Une autre série de développements importants pour un outil d’accessibilité consister à pouvoir gérer différentes versions d’offre de transport. Actuellement, cela se fait « à la main » sur le serveur, mais des outils ont été développés dans le cadre d’un projet outre Atlantique pour téléverser des jeux de données (préalablement qualifiés, un point indispensable pour espérer obtenir des indicateurs pertinents !) et configurer les graphes multimodaux depuis le web.
