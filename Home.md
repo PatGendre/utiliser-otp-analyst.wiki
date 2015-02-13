@@ -7,7 +7,7 @@ OTP Analyst est mis en oeuvre dans de grandes métropoles telles que New York ou
 
 Présentation du logiciel OTP-A
 
-Principes du calcul d'accessibilité transport.
+[Principes du calcul d'accessibilité](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Principes-du-calcul-d%27accessibilit%C3%A9-transport).
 
 Les données en entrée.
 
