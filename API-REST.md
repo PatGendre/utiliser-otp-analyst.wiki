@@ -1,0 +1,4 @@
+Les principaux services web (API REST)  fournis par OTP sont les suivants:
+- l’API de recherche d’itinéraire (Routing) : service web REST de recherche d’itinéraire aux formats JSON ou XML. Cette API peut être utilisée en combinaison avec un front-end javascript pour créer des applications interactive de recherche d’itinéraire en mode web.
+- l’API “transit index” permet d’interroger en REST les données GTFS hébergées sur le serveur OTP, par exemple les itinéraires desservant un arrêt particulier, les véhicules arrivant à un arrêt, les prochains arrêts sur un itinéraire, etc.
+- le service web OTP Analyst fournit des images (raster) de cartes isochrones des temps de trajet à partir d’un point, ou des couches au format vecteur (.SHP, GEOJSON). Comme Analyst fait partie d’OTP, tous les paramètres de recherche d’itinéraires peuvent s’y appliquer : heure de départ, mode et combinaison de modes, durée maximum de marche.
