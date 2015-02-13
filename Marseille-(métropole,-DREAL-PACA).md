@@ -18,8 +18,6 @@ Il est en outre possible de télécharger :
 
 Enfin, à titre de test, un premier calcul d’exemples d'indicateurs d'accessibilité illustre les possibilités d'OTP Analyst, à partir de 2 fichiers fournis par l'Agence d'Urbanisme (AGAM) localisant les collèges et les lycées sur le territoire métropolitain: nombre de collèges, nombre de places en collège, nombre de lycées, à moins de: 30 et 60 minutes, 0 et 1 correspondances, 400 et 800m de marche (en fonction du type de donnée affichée). Pour savoir comment fonctionne le calcul techniquement, il est possible d'étudier le code source (javascript) de la page.
 
- 
-prototype OpenTripPlanner Analyst pour la métropole Marseillaise (février 2014)
 
 L'apport du projet se situe à 2 niveaux : d'une part il met en évidence la pertinence des indicateurs d'accessibilité transport, d'autre part il se place dans un cadre de travail en « innovation ouverte ».
 Un des intérêts est que les développements conduits pour le site de Marseille (librairie javscript de calcul d’indicateurs) sont mutualisés : réciproquement, nous pouvons bénéficier d’évolutions qui auront pu être développées pour un projet à Mexico ou Washington. 
