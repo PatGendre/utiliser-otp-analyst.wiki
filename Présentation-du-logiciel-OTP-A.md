@@ -1,10 +1,10 @@
 OTP Analyst (OTPA) est un logiciel libre qui permet de produire en mode web des calculs d'accessibilité transport.
 Analyst est un module d’un logiciel de recherche d’itinéraires multimodaux OpenTripPlanner (OTP).
 
-Architecture.
+[Architecture](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Architecture).
 
-API REST.
+[API REST](https://github.com/PatGendre/utiliser-otp-analyst/wiki/API-REST).
 
-Client (javascript).
+[Client (javascript)](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Client-javascript).
 
 Branches.
