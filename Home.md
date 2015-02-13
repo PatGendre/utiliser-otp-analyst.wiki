@@ -9,7 +9,7 @@ Présentation du logiciel OTP-A
 
 [Principes du calcul d'accessibilité](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Principes-du-calcul-d%27accessibilit%C3%A9-transport).
 
-Les données en entrée.
+[Les données en entrée](https://github.com/PatGendre/utiliser-otp-analyst/wiki/Les-donn%C3%A9es-en-entr%C3%A9e).
 
 Utilisation interactive.
 
