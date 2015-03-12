@@ -1,6 +1,6 @@
 OTP Analyst permet de produire des scores et cartes d’accessibilité selon les principes généraux décrits.
 
-### LES BRANCHES
+### branches
 Le code source d’OTP  est publié sur https://github.com/opentripplanner (et pour les développements en cours sur le projet marseillais, sur une branche https://github.com/otp-dreal-paca/OpenTripPlanner dont les évolutions "factorisables" seront fusionnées avec la branche principale une fois la réalisation achevée).
 
 ### vue d'ensemble d'OTP
