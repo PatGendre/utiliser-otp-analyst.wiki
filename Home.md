@@ -17,4 +17,6 @@ OTP Analyst est mis en oeuvre dans de grandes métropoles telles que New York ou
 
 6. Exemples d'utilisation.
 
+7. Références.
+
 
