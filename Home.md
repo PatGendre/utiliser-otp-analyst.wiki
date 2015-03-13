@@ -14,6 +14,6 @@ OTP Analyst est mis en oeuvre dans de grandes métropoles telles que New York ou
 
 5. Calcul d'indicateurs (scripting).
 
-6. Exemples d'utilisation.
+6. [Exemples d'utilisation](https://github.com/PatGendre/utiliser-otp-analyst/wiki/6.-Exemples-d%27utilisation).
 
 7. [Références](https://github.com/PatGendre/utiliser-otp-analyst/wiki/7.-R%C3%A9f%C3%A9rences).
