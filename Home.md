@@ -1,7 +1,8 @@
 Ces pages décrivet l'utilisation d'OpenTripPlanner Analyst pour les calculs d'accessibilité transport.
 
 **Pour l'instant (avril 2015) ces pages ne sont pas maintenues** (en attendant de voir si c'est pertinent et comment mettre à jour!).
-[http://mim.cete-aix.fr/imgarea/otpanalyst-pres.html](http://mim.cete-aix.fr/imgarea/otpanalyst-pres.html).
+
+[Une version HTML un peu plus à jour est aussi disponible](http://mim.cete-aix.fr/imgarea/otpanalyst-pres.html).
 
 OTP Analyst (OTPA) est un logiciel libre qui permet de produire en mode web des calculs d'accessibilité transport.
 Analyst est un module [du logiciel de recherche d’itinéraires multimodaux OpenTripPlanner (OTP)](http://www.opentripplanner.org/), [déployé dans plusieurs villes  dont Grenoble en France](http://opentripplanner.readthedocs.org/en/latest/Deployments/). 
